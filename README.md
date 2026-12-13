@@ -2,16 +2,16 @@
 
 A brand-neutral website design system that every Nexora site starts from. Its look is inspired by apple.com (big type, generous white space, soft tiles, one accent colour), and its patterns come from Nexora's shipped projects. Every decision is backed by an established system: Apple HIG, Material 3, IBM Carbon, Shopify Polaris, GOV.UK and WCAG 2.2.
 
-**Live preview:** https://joshstevensonx.github.io/nexora-baseline/
+**Live preview:** https://joshstevensonx.github.io/
 
 | Page | What it shows |
 |---|---|
-| [Overview](https://joshstevensonx.github.io/nexora-baseline/) | The system at a glance and the five theme presets |
-| [Example homepage](https://joshstevensonx.github.io/nexora-baseline/example/) | A full homepage built only from baseline components |
-| [Example product page](https://joshstevensonx.github.io/nexora-baseline/example/product.html) | Sticky local nav, scroll story, pricing, compare, estimator, validated form |
-| [Components](https://joshstevensonx.github.io/nexora-baseline/components/) | All 22 components, plus modal, toast, tooltip, breadcrumb, skeleton and empty state |
-| [Tokens and styles](https://joshstevensonx.github.io/nexora-baseline/tokens/) | Colour roles for each theme, ramps, type, spacing, radius, shadow, motion, icons |
-| [Guidelines](https://joshstevensonx.github.io/nexora-baseline/docs/) | 17 sections, from the Apple pattern study to the adoption playbook |
+| [Overview](https://joshstevensonx.github.io/) | The system at a glance and the five theme presets |
+| [Example homepage](https://joshstevensonx.github.io/example/) | A full homepage built only from baseline components |
+| [Example product page](https://joshstevensonx.github.io/example/product.html) | Sticky local nav, scroll story, pricing, compare, estimator, validated form |
+| [Components](https://joshstevensonx.github.io/components/) | All 22 components, plus modal, toast, tooltip, breadcrumb, skeleton and empty state |
+| [Tokens and styles](https://joshstevensonx.github.io/tokens/) | Colour roles for each theme, ramps, type, spacing, radius, shadow, motion, icons |
+| [Guidelines](https://joshstevensonx.github.io/docs/) | 17 sections, from the Apple pattern study to the adoption playbook |
 
 The example content uses **Ndlela**, a fictional brand made up for the demo.
 
@@ -61,3 +61,4 @@ docs/, components/, tokens/, example/   the preview site (static HTML, no build 
 - Icons: [Lucide](https://lucide.dev) (MIT).
 - Motion respects `prefers-reduced-motion`, and nothing moves on its own without a pause control.
 - The site has no build step: GitHub Pages serves this folder as it is.
+- Every page links to every other page: a preview bar sits above the example site, and every page ends with a site map.
