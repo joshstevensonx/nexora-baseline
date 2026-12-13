@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexora Baseline · design system and live preview</title>
+<meta name="description" content="A brand-neutral, Apple-inspired website design system with tokens, five themes, 22 components and page templates.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>try{var t=localStorage.getItem('nb-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell-bar"><div class="shell-bar__in">
+<a class="shell-bar__brand" href="index.html">Nexora Baseline</a>
+<nav aria-label="Site"><a href="index.html" aria-current="page">Overview</a><a href="example/index.html">Example site</a><a href="example/product.html">Product page</a><a href="components/index.html">Components</a><a href="tokens/index.html">Tokens &amp; styles</a><a href="docs/index.html">Docs</a><a href="https://github.com/joshstevensonx/nexora-baseline">GitHub</a></nav>
+<label><span>Theme </span><select data-theme-select aria-label="Theme"><option value="light">Neutral light</option><option value="dark">Neutral dark</option><option value="ember">Bright accent</option><option value="noir">Premium dark</option><option value="mono">Mono</option></select></label>
+</div></header>
+
+<main id="main">
+<section class="section center"><div class="wrap">
+<p class="nb-eyebrow">Design system · v1.0</p>
+<h1 class="h-jumbo">Nexora Baseline</h1>
+<p class="lead" style="max-width:36ch;margin-left:auto;margin-right:auto">One calm system to start every website. Tokens, five themes, 22 components and page templates, accessible in every theme.</p>
+<div class="nb-ctas"><a class="nb-btn nb-btn--primary nb-btn--lg" href="example/index.html">See the example site</a><a class="nb-link nb-link--cta" href="components/index.html">Browse components</a></div>
+<div class="cards-links" style="text-align:left">
+<a class="nb-card" href="example/index.html"><h3>Example homepage</h3><p>A full homepage built only from baseline components: hero tiles, promo grid, carousel, FAQ, chat and consent.</p></a>
+<a class="nb-card" href="example/product.html"><h3>Example product page</h3><p>Sticky local nav, a scroll story, pricing, compare table, quote estimator and a validated form.</p></a>
+<a class="nb-card" href="components/index.html"><h3>Components</h3><p>All 22 components plus modal, toast, tooltip, breadcrumb and skeleton, with live states.</p></a>
+<a class="nb-card" href="tokens/index.html"><h3>Tokens &amp; styles</h3><p>Colour roles per theme, ramps, type scale, spacing, radius, shadow, motion and icons.</p></a>
+<a class="nb-card" href="docs/index.html"><h3>Guidelines</h3><p>17 sections: Apple pattern study, best-of matrix, archetypes, templates, quality gates and the adoption playbook.</p></a>
+<a class="nb-card" href="https://github.com/joshstevensonx/nexora-baseline"><h3>Source on GitHub</h3><p><code>tokens.css</code>, the Tailwind preset, DTCG tokens and the contrast report.</p></a>
+</div>
+</div></section>
+<section class="section section--alt"><div class="wrap">
+<h2 class="h-display center">Five themes. One set of components.</h2>
+<p class="lead center">Every text, border and focus pair passes WCAG 2.2 AA in each theme.</p>
+<div class="cards-links" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div data-theme="light" class="nb-card" style="background:var(--bg);color:var(--ink);border-color:var(--border)">
+<div class="nb-row" style="gap:6px"><span style="width:28px;height:28px;border-radius:50%;background:var(--accent)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--highlight)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);border:1px solid var(--border)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--border)"></span></div>
+<h3 style="margin-top:8px">Neutral light</h3><p style="color:var(--ink-muted);font-size:14px"><code>data-theme="light"</code></p>
+<div class="nb-row" style="gap:8px"><span class="nb-btn nb-btn--primary nb-btn--sm">Primary</span><span class="nb-link nb-link--cta" style="color:var(--link);font-size:14px">Link</span></div></div><div data-theme="dark" class="nb-card" style="background:var(--bg);color:var(--ink);border-color:var(--border)">
+<div class="nb-row" style="gap:6px"><span style="width:28px;height:28px;border-radius:50%;background:var(--accent)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--highlight)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);border:1px solid var(--border)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--border)"></span></div>
+<h3 style="margin-top:8px">Neutral dark</h3><p style="color:var(--ink-muted);font-size:14px"><code>data-theme="dark"</code></p>
+<div class="nb-row" style="gap:8px"><span class="nb-btn nb-btn--primary nb-btn--sm">Primary</span><span class="nb-link nb-link--cta" style="color:var(--link);font-size:14px">Link</span></div></div><div data-theme="ember" class="nb-card" style="background:var(--bg);color:var(--ink);border-color:var(--border)">
+<div class="nb-row" style="gap:6px"><span style="width:28px;height:28px;border-radius:50%;background:var(--accent)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--highlight)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);border:1px solid var(--border)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--border)"></span></div>
+<h3 style="margin-top:8px">Bright accent</h3><p style="color:var(--ink-muted);font-size:14px"><code>data-theme="ember"</code></p>
+<div class="nb-row" style="gap:8px"><span class="nb-btn nb-btn--primary nb-btn--sm">Primary</span><span class="nb-link nb-link--cta" style="color:var(--link);font-size:14px">Link</span></div></div><div data-theme="noir" class="nb-card" style="background:var(--bg);color:var(--ink);border-color:var(--border)">
+<div class="nb-row" style="gap:6px"><span style="width:28px;height:28px;border-radius:50%;background:var(--accent)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--highlight)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);border:1px solid var(--border)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--border)"></span></div>
+<h3 style="margin-top:8px">Premium dark</h3><p style="color:var(--ink-muted);font-size:14px"><code>data-theme="noir"</code></p>
+<div class="nb-row" style="gap:8px"><span class="nb-btn nb-btn--primary nb-btn--sm">Primary</span><span class="nb-link nb-link--cta" style="color:var(--link);font-size:14px">Link</span></div></div><div data-theme="mono" class="nb-card" style="background:var(--bg);color:var(--ink);border-color:var(--border)">
+<div class="nb-row" style="gap:6px"><span style="width:28px;height:28px;border-radius:50%;background:var(--accent)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--highlight)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);border:1px solid var(--border)"></span><span style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--border)"></span></div>
+<h3 style="margin-top:8px">Mono</h3><p style="color:var(--ink-muted);font-size:14px"><code>data-theme="mono"</code></p>
+<div class="nb-row" style="gap:8px"><span class="nb-btn nb-btn--primary nb-btn--sm">Primary</span><span class="nb-link nb-link--cta" style="color:var(--link);font-size:14px">Link</span></div></div></div>
+</div></section>
+<section class="section"><div class="wrap">
+<h2 class="h-display">Use it</h2>
+<pre class="nb-card" style="overflow:auto;font-family:var(--font-mono);font-size:14px;margin-top:24px">&lt;link rel="stylesheet" href="assets/css/tokens.css"&gt;
+&lt;link rel="stylesheet" href="assets/css/components.css"&gt;
+&lt;html data-theme="light"&gt;   &lt;!-- light | dark | ember | noir | mono --&gt;
+
+/* Tailwind */
+module.exports = { presets: [require('./exports/tailwind.preset.js')] }</pre>
+<p class="nb-meta mt-16">Example content uses Ndlela, a fictional brand made up for this demo.</p>
+</div></section>
+</main>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
